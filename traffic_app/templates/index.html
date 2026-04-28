@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic</title>
+</head>
+<body>
+
+<h2>Smart Traffic Simulation</h2>
+
+<a href="/admin/">Admin Setup</a>
+
+<h3>Intersections</h3>
+
+{% for i in intersections %}
+    <p><a href="/intersection/{{i.id}}/">{{i.name}}</a></p>
+{% endfor %}
+
+</body>
+</html>
